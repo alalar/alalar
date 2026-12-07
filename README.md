@@ -50,6 +50,6 @@ A lightweight, privacy-first mobile application built with a **100% serverless, 
 
 ### 📫 Get in Touch
 
-* 💼 **LinkedIn:** [Your LinkedIn Profile](https://linkedin.com)
+* 💼 **LinkedIn:** [linkedin.com/in/alberto-alvarez-arbesu](https://www.linkedin.com/in/alberto-alvarez-arbesu/)
 * 📧 **Email:** your.email@example.com
 * 📍 **Location:** Murcia, Spain *(Open to Remote / Hybrid)*
