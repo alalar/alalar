@@ -1,10 +1,12 @@
 # Hi there, I'm Alberto Alvarez Arbesu (Alalar) 👋
-### Senior Business Analyst | Solutions Architect | Full Stack & AI Developer
+### Senior Full-Stack Engineer & Technical Lead | C# / .NET, Angular, TypeScript, SQL | SAP HANA & AI Integrations
 
-With **20 years of experience at StayinFront**—including the last **10 years as a Senior Business Analyst**—I specialize in bridging the gap between complex business requirements and scalable, user-centric software solutions.
+Hands-on **Senior Full-Stack Engineer & Technical Lead** (`B.Sc. in Computer Science`, University of Oviedo) with **20 years of experience** architecting enterprise software across Europe in **100% remote** environments. Currently open to remote B2B (via Spanish S.L.U.) and permanent roles.
 
-I am currently **open to new career opportunities** where I can leverage my strategic analytical background alongside hands-on technical execution in modern web, mobile, and AI-driven architectures.
+### 💼 Enterprise Highlights
 
+* **Stayinfront implementation on PepsiCo / Mondelez Europe**: Architected full-stack systems (`C# / .NET`, `Angular`, `SQL Server`) processing 10,000+ daily orders across 15+ countries.
+* **SAP S/4HANA Integration**: Led end-to-end architectural transition and bi-directional API synchronization with a zero-bug production rollout.
 ---
 
 ### 🚀 Featured Projects (AI & Personal Finance Automation)
@@ -29,13 +31,10 @@ A lightweight, privacy-first mobile application built with a **100% serverless, 
 
 ### 💼 Professional Experience
 
-**Senior Business Analyst** | *StayinFront* *(Last 10 Years)*
+**Senior Business Analyst** | *StayinFront* *(Last 20 Years)*
 * Led requirements engineering, functional design, and CRM/Retail solution architecture for enterprise clients.
 * Acted as the strategic liaison between business stakeholders and software engineering teams across full SDLC lifecycles.
 * Drove process optimization, data modeling, KPI definition, and user acceptance testing (UAT).
-
-**Software & Solutions Specialist** | *StayinFront* *(Previous 10 Years)*
-* Hands-on software development, system implementation, technical consulting, and enterprise application support.
 
 ---
 
